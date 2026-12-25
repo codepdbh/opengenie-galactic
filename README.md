@@ -42,8 +42,17 @@ En [Releases](../../releases) hay dos APK:
   teléfono. Se instala como una app aparte.
 
 ## Cómo se usa
+1. Prepara los archivos y carpetas de la siguiente manera:
 
-1. En el ordenador, prepara los datos desde tu copia instalada:
+   - `./build/OpenAoK-data` (copia toda la carpeta `OpenAoK-data` preparada según las instrucciones de [OpenAoK Android Evolved](https://github.com/codepdbh/openaok-android-evolved))
+   - `./original_game_1999` (copia aquí los datos de tu propio CD de AOE)
+   - `./Star Wars Galactic Battlegrounds` (carpeta del juego instalado, incluyendo *Clone Campaigns*)
+
+   ```sh
+   ./build.sh
+   ```
+   
+2. Prepara los datos desde tu copia instalada:
 
    ```sh
    python tools/evolved/prepare_swgb.py --game "RUTA/Star Wars Galactic Battlegrounds/Game"
@@ -51,12 +60,12 @@ En [Releases](../../releases) hay dos APK:
 
    Escribe `build/OpenSWGB-data`. Tu copia no se modifica. Los tipos de letra
    se toman de los datos de The Age of Kings (`build/OpenAoK-data`, o la
-   carpeta que indiques con `--fonts`): prepáralos antes con `./build.sh`.
+   carpeta que indiques con `--fonts`): prepáralo en el paso 1
 
-2. Copia todo lo que hay dentro de `build/OpenSWGB-data` en la memoria del
+3. Copia todo lo que hay dentro de `build/OpenSWGB-data` en la memoria del
    teléfono, en la carpeta `aokandroidevolved/swgb`.
 
-3. Instala la APK de OpenGenie Galactic y ábrela. La primera vez comprueba
+4. Instala la APK de OpenGenie Galactic y ábrela. La primera vez comprueba
    todos los archivos.
 
 ## Compilar
@@ -119,8 +128,17 @@ testing of the campaigns, and more. Progress is in
   any phone. It installs as an app of its own.
 
 ### How to use it
+1. Prepare the files and folders as follows:
 
-1. On a computer, prepare the data from your installed copy:
+  ./build/OpenAoK-data (Copy the entire OpenAoK-data folder prepared as instructed in [OpenAoK Android Evolved](https://github.com/codepdbh/openaok-android-evolved))
+  ./original_game_1999 (copy your own CD's AOE into here)
+  ./Star Wars Galactic Battlegrounds (Installed game folder, including Clone Campaigns)
+  
+  ```sh
+  ./build.sh
+  ```
+  
+2. Prepare the data from your installed copy:
 
    ```sh
    python tools/evolved/prepare_swgb.py --game "PATH/Star Wars Galactic Battlegrounds/Game"
@@ -128,12 +146,12 @@ testing of the campaigns, and more. Progress is in
 
    It writes `build/OpenSWGB-data`. Your copy is not changed. The fonts come
    from The Age of Kings' data (`build/OpenAoK-data`, or the folder given with
-   `--fonts`): prepare it first with `./build.sh`.
+   `--fonts`): prepare it in step 1
 
-2. Copy everything inside `build/OpenSWGB-data` to the phone's storage, into
+3. Copy everything inside `build/OpenSWGB-data` to the phone's storage, into
    the folder `aokandroidevolved/swgb`.
 
-3. Install the OpenGenie Galactic APK and open it. The first time, it checks
+4. Install the OpenGenie Galactic APK and open it. The first time, it checks
    every file.
 
 ### Building
